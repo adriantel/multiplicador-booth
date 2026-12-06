@@ -29,7 +29,7 @@ Both implementations perform signed multiplication using a sequential approach.
 ## Project Structure
 
 ```text
-T1/
+multiplicador-booth/
 │
 ├── rtl/
 │   ├── estructurado/
@@ -39,6 +39,7 @@ T1/
 │   │   ├── registro_M.sv
 |   |   ├── registro_X.sv
 │   │   ├── shifter_LO.sv
+│   │   ├── shifter_HI.sv
 |   |   └── sum_sub.sv
 │   │
 │   └── plano/
@@ -58,8 +59,8 @@ T1/
 │   │   └── plano.qsf
 |   |   
 │   └── archives/
-│       ├── plano.qpf
-│       └── plano.qsf
+│       ├── estructurado_avanzado.qar
+│       └── plano.qar
 │   
 ├── docs/
 │   ├── Multiplicador_Report.pdf
