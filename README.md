@@ -18,10 +18,8 @@ Both implementations perform signed multiplication using a sequential approach.
 - Sequential signed multiplication using the Booth algorithm.
 - Structured architecture based on Data-Path and Control-Path separation.
 - Flat architecture with integrated control and datapath logic.
-- Modular RTL design using SystemVerilog.
 - Finite State Machine (FSM) for operation control.
 - Basic and advanced verification environments.
-- Randomized stimulus generation with constrained operands.
 - Scoreboard-based result checking.
 - Functional coverage analysis.
 - Hardware resource and timing performance analysis.
@@ -72,7 +70,7 @@ multiplicador-booth/
 
 ## Simulation and Verification
 
-Two different testbenches have been developed to verify the structured multiplier architecture.
+Two different testbenches to verify the structured multiplier architecture.
 
 - **Basic testbench:** verifies the multiplier operation using directed and randomized test cases, checking the correctness of the results.
 - **Advanced testbench:** uses SystemVerilog verification features, including constrained random stimulus generation, scoreboard-based checking and functional coverage.
@@ -87,8 +85,6 @@ Both testbenches have been simulated to verify the correct behavior of the multi
 - **Simulation:** QuestaSim
 - **HDL:** SystemVerilog
 - **Multiplication Algorithm:** Booth
-- **Architectures:** Structured and Flat
-- **Operation:** Sequential signed multiplication
 
 ## Performance Analysis
 
